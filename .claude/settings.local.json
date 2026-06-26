@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from app.llm import prompts; assert 'HEDGE UNVERIFIABLE CAUSES' in prompts.GUARDRAILS; print\\('ok'\\)\")",
+      "Bash(python -c \"from app.llm import prompts; assert 'GROUND EVERYTHING' in prompts.GUARDRAILS; print\\('ok'\\)\")"
+    ]
+  }
+}
